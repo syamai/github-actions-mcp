@@ -1,0 +1,9 @@
+src/
+tests/
+*.ts
+!dist/**/*.d.ts
+tsconfig.json
+.github/
+.gitignore
+*.log
+.DS_Store
